@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋 I'm Khushbu Chauhan
 
-<!--
-**khushbuchauhan10/khushbuchauhan10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Graduate  
+💻 Frontend Developer (HTML, CSS, JavaScript, React)  
+📊 Exploring Backend & Data Analytics  
+🚀 Actively building real-world projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- HTML, CSS, JavaScript
+- React.js
+- Python
+- SQL
+- Excel
+- DSA (LeetCode, GFG)
+
+---
+
+## 📌 Projects
+- User Management System (PHP & MySQL)
+- Student Management Portal
+- Data Analysis Mini Projects
+
+---
+
+## 🌱 Currently Learning
+- Backend Development
+- Data Analytics
+- Problem Solving
+
+---
+
+📫 Open to Internship & Entry-Level Tech Opportunities
